@@ -64,8 +64,8 @@ This project integrates with the [Fake Store API](https://fakestoreapi.com/) for
 
 1. **Clone the repository**
 ```bash
-git clone <YOUR_GIT_URL>
-cd <YOUR_PROJECT_NAME>
+git clone https://github.com/googlebaba01/mini-Commerce
+cd mini-Commerce
 ```
 
 2. **Install dependencies**
