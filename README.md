@@ -145,7 +145,7 @@ The application is built with a mobile-first approach:
 ## 🌐 Deployment
 
 ### Deploy with Lovable
-[Vercel](https://lovable.dev/projects/8076f5ee-aaa2-4f1a-8726-1273aa14ae6e).
+[Vercel](https://mini-commerce-kohl.vercel.app/)
 
 ### Manual Deployment
 1. Build the project: `npm run build`
